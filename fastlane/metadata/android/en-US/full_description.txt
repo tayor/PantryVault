@@ -1,0 +1,16 @@
+PantryVault is a zero-cloud, offline-first pantry and food batch expiration tracker that helps reduce food waste using a local barcode dictionary, Glance home-screen widget, and tag-matched recipe suggestions.
+
+Key features:
+- Batch-level pantry, fridge, and freezer inventory tracking with expiration dates
+- On-device barcode scanner (ZXing) paired with a customizable local product dictionary
+- Proactive expiration alerts before ingredients go bad
+- Tag-matched local recipe book that highlights dishes using soon-to-expire items
+- Jetpack Glance home-screen widget showing urgent expiring batches at a glance
+- Portable JSON backup and restore for your pantry and recipe catalog
+
+Privacy and permissions:
+- Zero network access: INTERNET and ACCESS_NETWORK_STATE permissions are explicitly removed at build time
+- Camera is used only for scanning product barcodes locally
+- Notifications, vibration, and boot-completed permissions power local expiration reminders
+
+Licensed under the GNU General Public License v3.0 or later.

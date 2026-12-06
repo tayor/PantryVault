@@ -1,0 +1,90 @@
+package app.pantryvault.android.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Warm Organic Kitchen Palette — Botanical Sage, Terracotta Amber & Alabaster
+val SagePrimaryLight = Color(0xFF1F5B43)
+val OnSagePrimaryLight = Color(0xFFFFFFFF)
+val SageContainerLight = Color(0xFFC7EBD8)
+val OnSageContainerLight = Color(0xFF062116)
+
+val TerracottaSecondaryLight = Color(0xFF9C4D1E)
+val OnTerracottaSecondaryLight = Color(0xFFFFFFFF)
+val TerracottaContainerLight = Color(0xFFFFDCC7)
+val OnTerracottaContainerLight = Color(0xFF341400)
+
+val SlateTealTertiaryLight = Color(0xFF2E6375)
+val OnSlateTealTertiaryLight = Color(0xFFFFFFFF)
+val SlateTealContainerLight = Color(0xFFC9E7F2)
+val OnSlateTealContainerLight = Color(0xFF001F28)
+
+val ErrorRedLight = Color(0xFFBA1A1A)
+val OnErrorRedLight = Color(0xFFFFFFFF)
+val ErrorContainerLight = Color(0xFFFFDAD6)
+val OnErrorContainerLight = Color(0xFF410002)
+
+val AlabasterBackgroundLight = Color(0xFFF9F7F2)
+val WarmInkLight = Color(0xFF1A1D1A)
+val WarmSurfaceLight = Color(0xFFF9F7F2)
+val WarmSurfaceVariantLight = Color(0xFFE7E4DC)
+val WarmOnSurfaceVariantLight = Color(0xFF434842)
+val WarmOutlineLight = Color(0xFF747972)
+val WarmOutlineVariantLight = Color(0xFFC6C8BF)
+val WarmSurfaceContainerLowestLight = Color(0xFFFFFFFF)
+val WarmSurfaceContainerLowLight = Color(0xFFF3F0E9)
+val WarmSurfaceContainerLight = Color(0xFFEDEAE1)
+val WarmSurfaceContainerHighLight = Color(0xFFE6E3D9)
+val WarmSurfaceContainerHighestLight = Color(0xFFDFDCD1)
+
+// Dark Theme — Deep Slate Forest & Warm Honey
+val SagePrimaryDark = Color(0xFF8CD6B4)
+val OnSagePrimaryDark = Color(0xFF003826)
+val SageContainerDark = Color(0xFF0F4C36)
+val OnSageContainerDark = Color(0xFFC7EBD8)
+
+val TerracottaSecondaryDark = Color(0xFFF7B88B)
+val OnTerracottaSecondaryDark = Color(0xFF532200)
+val TerracottaContainerDark = Color(0xFF77360B)
+val OnTerracottaContainerDark = Color(0xFFFFDCC7)
+
+val SlateTealTertiaryDark = Color(0xFF96CFE2)
+val OnSlateTealTertiaryDark = Color(0xFF003544)
+val SlateTealContainerDark = Color(0xFF144C5D)
+val OnSlateTealContainerDark = Color(0xFFC9E7F2)
+
+val ErrorRedDark = Color(0xFFFFB4AB)
+val OnErrorRedDark = Color(0xFF690005)
+val ErrorContainerDark = Color(0xFF93000A)
+val OnErrorContainerDark = Color(0xFFFFDAD6)
+
+val DeepForestBackgroundDark = Color(0xFF111513)
+val WarmPaperDark = Color(0xFFE5E3DC)
+val DeepForestSurfaceDark = Color(0xFF111513)
+val DeepForestSurfaceVariantDark = Color(0xFF282E2A)
+val DeepForestOnSurfaceVariantDark = Color(0xFFC2C8C1)
+val DeepForestOutlineDark = Color(0xFF8C938B)
+val DeepForestOutlineVariantDark = Color(0xFF3E4540)
+val DeepForestSurfaceContainerLowestDark = Color(0xFF0B0E0D)
+val DeepForestSurfaceContainerLowDark = Color(0xFF171C19)
+val DeepForestSurfaceContainerDark = Color(0xFF1C221E)
+val DeepForestSurfaceContainerHighDark = Color(0xFF242B26)
+val DeepForestSurfaceContainerHighestDark = Color(0xFF2E3630)
+
+// Semantic Freshness Accent Tokens (Always paired with icons & text for A11Y)
+val FreshnessExpiredBgLight = Color(0xFFFFDAD6)
+val FreshnessExpiredFgLight = Color(0xFF93000A)
+val FreshnessCriticalBgLight = Color(0xFFFFDFC8)
+val FreshnessCriticalFgLight = Color(0xFF9A3400)
+val FreshnessSoonBgLight = Color(0xFFFFEFC2)
+val FreshnessSoonFgLight = Color(0xFF7A5300)
+val FreshnessFreshBgLight = Color(0xFFD1EFE0)
+val FreshnessFreshFgLight = Color(0xFF14523A)
+
+val FreshnessExpiredBgDark = Color(0xFF5C1517)
+val FreshnessExpiredFgDark = Color(0xFFFFB4AB)
+val FreshnessCriticalBgDark = Color(0xFF5B270A)
+val FreshnessCriticalFgDark = Color(0xFFFFB786)
+val FreshnessSoonBgDark = Color(0xFF4F3A05)
+val FreshnessSoonFgDark = Color(0xFFFAD165)
+val FreshnessFreshBgDark = Color(0xFF103F2C)
+val FreshnessFreshFgDark = Color(0xFF97E0BF)

@@ -1,0 +1,5 @@
+Initial 1.0.0 release of PantryVault:
+- Offline pantry and batch expiration tracking
+- Local ZXing barcode scanner and product dictionary
+- Tag-matched recipe book, Glance home widget, and local backups
+- Zero network permissions

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- PantryVault lid -->
+    <path
+        android:fillColor="#F4B254"
+        android:pathData="M37,26 H71 A4,4 0 0 1 75,30 V34 A3,3 0 0 1 72,37 H36 A3,3 0 0 1 33,34 V30 A4,4 0 0 1 37,26 Z" />
+    <!-- PantryVault jar body (shield silhouette) -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M33,40 H75 A7,7 0 0 1 82,47 V69 A15,15 0 0 1 67,84 H41 A15,15 0 0 1 26,69 V47 A7,7 0 0 1 33,40 Z" />
+    <!-- Fresh leaf + vault keyhole cutout inside jar -->
+    <path
+        android:fillColor="#1E523E"
+        android:pathData="M54,48 C63,48 68,54 67,63 C61,64 56,62 54,57 C52,62 47,64 41,63 C40,54 45,48 54,48 Z" />
+    <path
+        android:fillColor="#1E523E"
+        android:pathData="M52,58 H56 V75 H52 Z" />
+    <!-- Subtle barcode accent stripes at jar base -->
+    <path
+        android:fillColor="#D98A2B"
+        android:pathData="M42,72 H45 V77 H42 Z M47,72 H49 V77 H47 Z M59,72 H61 V77 H59 Z M63,72 H66 V77 H63 Z" />
+</vector>
